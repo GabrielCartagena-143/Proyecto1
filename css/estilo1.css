@@ -1,0 +1,21 @@
+body{
+    background-color: chocolate;
+}
+h1{
+    color: burlywood;
+}
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+p{
+    background-color: crimson;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+.pepe{
+    background-color:green;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+    ;font-size: 30px;
+}
